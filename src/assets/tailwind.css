@@ -1,0 +1,28 @@
+@import "./styles/components.css";
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+@font-face {
+    font-family: interBold;
+    src: url(../assets/Fonts/Inter\ Bold.otf);
+}
+
+@font-face {
+    font-family: interLight;
+    src: url(../assets/Fonts/Inter\ Light.otf);
+}
+
+@font-face {
+    font-family: interMedium;
+    src: url(../assets/Fonts/Inter\ Medium.otf);
+}
+
+@font-face {
+    font-family: vazir;
+    src: url(../assets/Fonts/Vazir.ttf);
+}

@@ -1,0 +1,33 @@
+@layer components {
+    .nav-link{
+        @apply font-light text-[21px] text-secondaryText flex gap-3 px-3 lg:px-10;
+    }
+
+    .nav-link-hover{
+        @apply bg-white transition duration-500 rounded-lg;
+    }
+
+    .router-link-active{
+        @apply text-primaryText bg-white rounded-lg py-1;
+    }
+
+    .task-count{
+        @apply h-44 px-5 space-y-5 bg-white rounded-2xl;
+    }
+
+    .task-count-head{
+        @apply flex gap-24 justify-between items-center h-[50%] font-vazir text-[20px];
+    }
+    
+    .task-count-head img{
+        @apply w-6 border border-primaryText rounded-full
+    }
+    
+    .task-count-value{
+        @apply text-5xl w-fit drop-shadow-[0_0_10px_green];
+    }
+
+    .button-hover-bgGreen{
+        @apply hover:bg-lightGreen hover:text-white transition duration-500;
+    }
+}
