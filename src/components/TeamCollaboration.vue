@@ -30,7 +30,7 @@
 
 
 <template>
-    <section class="bg-white rounded-2xl p-5">
+    <section class="bg-white rounded-2xl p-5 shadow-xl">
         <div class="flex justify-between items-center">
             <h1 class="text-xl lg:text-2xl font-vazir font-bold text-primaryText">همکاری تیمی</h1>
             <button class="text-sm md:text-lg font-vazir border-2 border-lightGreen rounded-full py-1 px-4 md:px-5 button-hover-bgGreen">مشاهده بیشتر</button>

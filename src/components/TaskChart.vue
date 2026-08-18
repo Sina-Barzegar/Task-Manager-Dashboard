@@ -29,7 +29,7 @@
             legend: {
                 position: 'bottom',
                 labels: {
-                    font: { size: 18, family: 'vazir' },
+                    font: { size: 15, family: 'vazir' },
                     boxWidth: 22,
                     boxHeight: 16,
                 },
@@ -42,7 +42,7 @@
 
 
 <template>
-    <section class="bg-white rounded-2xl">
+    <section class="bg-white rounded-2xl shadow-xl">
         <div class="">
             <h1 class="p-5 text-xl lg:text-2xl font-vazir font-bold text-primaryText">وضعیت تسک‌ها</h1>
         </div>

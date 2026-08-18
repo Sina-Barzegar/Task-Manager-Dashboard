@@ -10,7 +10,7 @@
 
 <template>
     <section class="grid gap-5 md:grid-cols-2 xl:flex justify-center lg:gap-10">
-        <div class="xl:w-[23%] h-44 px-5 space-y-5 bg-gradient-to-b from-darkGreen to-lightGreen text-white rounded-2xl">
+        <div class="xl:w-[23%] h-44 px-5 space-y-5 bg-gradient-to-b from-darkGreen to-lightGreen text-white rounded-2xl button-hover-outScale shadow-lg">
             <div class="task-count-head">
                 <h3 class="">همه تسک‌ها</h3>
                 <button>
@@ -22,7 +22,7 @@
             </div>
         </div>
 
-        <div class="task-count xl:w-[23%]">
+        <div class="task-count xl:w-[23%] button-hover-outScale shadow-lg">
             <div class="task-count-head">
                 <h3 class="text-primaryText">تسک‌های انجام شده</h3>
                 <button>
@@ -35,7 +35,7 @@
         </div>
 
 
-        <div class="task-count xl:w-[23%]">
+        <div class="task-count xl:w-[23%] button-hover-outScale shadow-lg">
             <div class="task-count-head">
                 <h3 class="text-primaryText">تسک‌های در انتظار</h3>
                 <button>

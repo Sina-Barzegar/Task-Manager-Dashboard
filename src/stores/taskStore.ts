@@ -34,11 +34,45 @@ export const useTaskStore = defineStore('tasksStore', ()=>{
           return t.completed === true
         case "false":
           return t.completed === false
+        default:
+          return true
       }
     })
+    console.log(taskStatus.value); // تست کنم ببینم چی برمیگردونه هم بدون فیلتر هم بعد فیلتر تسک ها
     return filteredTask
   })
 
-  return { tasks, taskStatus, getTasks, getTaskStatus, computedTasks }
+
+  function addTask(name: string, priority: string, status: boolean){
+    const newTask: Task= {
+      id: tasks.value.length+1,
+      userId: tasks.value.length+1,
+      title: name,
+      completed: status,
+      priority: priority
+    }
+    tasks.value.push(newTask);
+
+    return newTask
+  }
+
+  function removeTask(id: number){
+    tasks.value = tasks.value.filter(t => t.userId === id);
+  }
+  
+  function updateTask(id: number, name: string, priority: string, status: boolean,){
+      const task = tasks.value.find(t => t.userId === id)
+      
+      if (task) {
+        task.title = name;
+        task.priority = priority;
+        task.completed = status;
+      }
+  }
+  // در فانکشن های افزودن تسک و حذف تسک لیست تسک ها را در لوکال استوریج ذخیره نکردیم چون در اصل لیست تسک ها بعد از تغییر
+  // باید در بک اند و دیتابیس ذخیره شود نه در لوکال استوریج ، بنابراین بعد از رفرش شدن صفحه ، وضعیت لیست تسک ها به وضعیت
+  // قبل از تغییر و با همان داده های ای پی آی فیک برمیگردد
+
+  return { tasks, taskStatus, getTasks, getTaskStatus, computedTasks, addTask, removeTask, updateTask }
   
 })

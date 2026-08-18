@@ -25,15 +25,15 @@
         confirmedPassError.value = ''
 
         if(password.value.length < 8){
-            passError.value = "password is not valid"
+            passError.value = "رمز عبور معتبر نیست"
         }
 
         if(!email.value.includes('@')){
-            emailError.value = "email is not valid"
+            emailError.value = "ایمیل معتبر نیست"
         }
         
         if(password.value !== confirmedPassword.value){
-            confirmedPassError.value = "password is not match"
+            confirmedPassError.value = "رمز عبور مطابقت ندارد"
         }
 
         if(!emailError.value && !passError.value && !confirmedPassError.value){
@@ -68,16 +68,16 @@
                     <input v-model="userName" type="text" placeholder="نام کاربری" class="bg-sectionGray lg:text-lg xl:text-xl font-vazir h-12 xl:h-14 px-5 rounded-xl outline-none focus:bg-lightGreen focus:text-white transition duration-300">
                     <div>
                         <input v-model="email" type="email" placeholder="ایمیل" class="w-full bg-sectionGray lg:text-lg xl:text-xl font-vazir h-12 xl:h-14 px-5 rounded-xl outline-none focus:bg-lightGreen focus:text-white transition duration-300">
-                        <p class="pt-1 lg:px-5 text-[14px] lg:text-[15px] xl:text-[17px] text-red-600 font-interMedium">{{ emailError }}</p>
+                        <p class="pt-1 lg:px-5 text-[14px] lg:text-[15px] xl:text-[17px] text-red-600 font-vazir">{{ emailError }}</p>
                     </div>
                     <div>
                         <input v-model="password" type="password" placeholder="رمز عبور" class="w-full bg-sectionGray lg:text-lg xl:text-xl font-vazir h-12 xl:h-14 px-5 rounded-xl outline-none focus:bg-lightGreen focus:text-white transition duration-300">
                         <p class="pt-1 lg:px-5 text-[14px] lg:text-[15px] xl:text-[17px] font-vazir text-lightGreen">رمز عبور باید حداقل 8 کاراکتر باشد.</p>
-                        <p class="pt-1 lg:px-5 text-[14px] lg:text-[15px] xl:text-[17px] text-red-600 font-interMedium">{{ passError }}</p>
+                        <p class="pt-1 lg:px-5 text-[14px] lg:text-[15px] xl:text-[17px] text-red-600 font-vazir">{{ passError }}</p>
                     </div>
                     <div>
                         <input v-model="confirmedPassword" type="password" placeholder="تکرار رمز عبور" class="w-full bg-sectionGray lg:text-lg xl:text-xl font-vazir h-12 xl:h-14 px-5 rounded-xl outline-none focus:bg-lightGreen focus:text-white transition duration-300">
-                        <p class="pt-1 lg:px-5 text-[14px] lg:text-[15px] xl:text-[17px] text-red-600 font-interMedium">{{ confirmedPassError }}</p>
+                        <p class="pt-1 lg:px-5 text-[14px] lg:text-[15px] xl:text-[17px] text-red-600 font-vazir">{{ confirmedPassError }}</p>
                     </div>
                 </div>
 

@@ -1,14 +1,14 @@
 @layer components {
     .nav-link{
-        @apply font-light text-[21px] text-secondaryText flex gap-3 px-3 lg:px-10;
+        @apply font-light text-[21px] text-secondaryText flex gap-3 px-3 lg:px-10 rounded-lg py-1;
     }
 
     .nav-link-hover{
-        @apply bg-white transition duration-500 rounded-lg;
+        @apply lg:hover:bg-white transition duration-500;
     }
 
     .router-link-active{
-        @apply text-primaryText bg-white rounded-lg py-1;
+        @apply text-primaryText bg-white;
     }
 
     .task-count{
@@ -28,6 +28,13 @@
     }
 
     .button-hover-bgGreen{
-        @apply hover:bg-lightGreen hover:text-white transition duration-500;
+        @apply lg:hover:bg-lightGreen lg:hover:text-white transition duration-500;
+    }
+
+    .button-hover-inScale{
+        @apply lg:hover:scale-90 transition duration-300
+    }
+    .button-hover-outScale{
+        @apply lg:hover:scale-110 transition duration-300
     }
 }

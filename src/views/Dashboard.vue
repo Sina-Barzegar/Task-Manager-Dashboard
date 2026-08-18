@@ -7,7 +7,8 @@
     import TasksCount from '@/components/TasksCount.vue';
     import TeamCollaboration from '@/components/TeamCollaboration.vue';
     import router from '../router';
-    import { onMounted } from 'vue';
+    import { onMounted, ref } from 'vue';
+    import AddTaskModal from '@/components/AddTaskModal.vue';
 
 
     onMounted(()=>{
@@ -16,6 +17,7 @@
         }
     })
 
+    const toggle = ref(false);
 </script>
 
 
@@ -35,10 +37,12 @@
                         <p class="text-lightGreen text-sm md:text-base xl:text-lg">تسک‌های خود را سازماندهی، پیگیری و تکمیل کنید.</p>
                     </div>
                     <div class="flex items-center gap-7 md:gap-4 mt-7 md:m-0">
-                        <button class="w-32 md:w-36 lg:w-40 xl:w-44 h-10 lg:h-12 xl:h-14 text-sm lg:text-lg bg-gradient-to-b from-darkGreen to-lightGreen text-white rounded-full font-vazir hover:text-primaryText transition duration-500">افزودن تسک</button>
-                        <button class="w-32 lg:w-36 xl:w-40 h-10 lg:h-12 xl:h-14 text-sm lg:text-lg bg-white text-lightGreen border-2 border-lightGreen rounded-full font-vazir button-hover-bgGreen">وارد کردن داده‌ها</button>
+                        <button @click="toggle = !toggle" class="w-32 md:w-36 lg:w-40 xl:w-44 h-10 lg:h-12 xl:h-14 text-sm lg:text-lg bg-gradient-to-b from-darkGreen to-lightGreen text-white rounded-full font-vazir lg:button-hover-inScale">افزودن تسک</button>
+                        <button class="w-32 lg:w-36 xl:w-40 h-10 lg:h-12 xl:h-14 text-sm lg:text-lg bg-white text-lightGreen border-2 border-lightGreen rounded-full font-vazir lg:button-hover-bgGreen">وارد کردن داده‌ها</button>
                     </div>
                 </div>
+
+                <AddTaskModal mode="add" @close="toggle = false" :class="toggle ? 'opacity-100 transition-all duration-700' : 'invisible opacity-0 transition-all duration-700'"></AddTaskModal>
 
                 <div class="mt-7">
                     <TasksCount></TasksCount>

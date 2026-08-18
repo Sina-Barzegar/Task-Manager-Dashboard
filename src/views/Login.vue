@@ -23,11 +23,11 @@
 
 
         if(!email.value || !password.value){
-            nullError.value = " you haven't properly inserted information "
+            nullError.value = " لطفا اطلاعات را به درستی وارد کنید "
             authStore.error = nullError.value
         }
         if(email.value !== savedUser.email || password.value !== savedUser.password){
-            matchError.value = " email or password is invalid "
+            matchError.value = " ایمیل یا رمز عبور معتبر نیست "
             authStore.error = matchError.value
         }
         
